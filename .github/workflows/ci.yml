@@ -23,4 +23,5 @@ jobs:
           tools: phpcs
 
       - name: Lint PSR12
-        run: phpcs --standard=PSR12 src test
+        run: phpcs --standard=PSR12 src test 
+        
