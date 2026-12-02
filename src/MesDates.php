@@ -14,4 +14,4 @@ class MesDates
             'demain' => $date->format('d-m-Y'),
         ], JSON_THROW_ON_ERROR);
     }
-}
+} 
