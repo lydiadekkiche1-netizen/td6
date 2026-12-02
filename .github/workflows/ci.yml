@@ -15,3 +15,12 @@ jobs:
 
       - name: Afficher les fichiers
         run: ls
+
+      - name: Installer PHP et phpcs
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          tools: phpcs
+
+      - name: Lint PSR12
+        run: phpcs --standard=PSR12 src test
